@@ -1,0 +1,5 @@
+aiomqtt==2.5.1
+qubopy==0.3.6
+pytest-homeassistant-custom-component==0.13.375
+mypy
+ruff

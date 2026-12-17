@@ -1,0 +1,42 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sign in to Qubo",
+        "description": "Enter your Indian mobile number. Qubo will send you an SMS code.",
+        "data": {
+          "phone": "Mobile number (+91)"
+        }
+      },
+      "otp": {
+        "title": "Verify your mobile number",
+        "description": "Enter the one-time code from Qubo.",
+        "data": {
+          "otp": "SMS code"
+        }
+      },
+      "profile": {
+        "title": "Choose the Qubo profile that owns your plugs",
+        "data": {
+          "profile": "Profile"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to Qubo. Try again.",
+      "invalid_phone": "Enter a 10-digit Indian mobile number.",
+      "invalid_auth": "Qubo rejected this code. Check it or restart setup to request a new one.",
+      "sms_failed": "Qubo could not send a code. Check the number and try again later."
+    },
+    "abort": {
+      "no_profiles": "Qubo did not return an account profile.",
+      "no_plugs": "No active HSP smart plugs were found. Check the selected profile in the Qubo app.",
+      "no_refresh": "Qubo did not issue a refreshable session. Check your profile and sign in again.",
+      "already_configured": "This Qubo account is already configured.",
+      "unique_id_mismatch": "Choose the same Qubo account as before.",
+      "reauth_successful": "Qubo sign-in renewed.",
+      "invalid_auth": "Qubo rejected the login. Start setup again.",
+      "cannot_connect": "Could not reach Qubo. Start setup again."
+    }
+  }
+}

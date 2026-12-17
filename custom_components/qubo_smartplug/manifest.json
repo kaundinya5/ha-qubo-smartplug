@@ -1,0 +1,12 @@
+{
+  "domain": "qubo_smartplug",
+  "name": "Qubo Smart Plug",
+  "codeowners": ["@kaundinya5"],
+  "config_flow": true,
+  "documentation": "https://github.com/kaundinya5/ha-qubo-smartplug",
+  "integration_type": "hub",
+  "iot_class": "cloud_push",
+  "issue_tracker": "https://github.com/kaundinya5/ha-qubo-smartplug/issues",
+  "requirements": ["aiomqtt==2.5.1", "qubopy==0.3.6"],
+  "version": "0.1.0"
+}
